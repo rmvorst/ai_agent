@@ -1,6 +1,7 @@
-from functions.get_file_content import get_file_content
+from functions.write_file import write_file
 
-files = ["main.py", "pkg/calculator.py", "/bin/cat", "pkg/does_not_exist.py"]
-for file in files:
+files = ["lorem.txt", "pkg/morelore.txt", "/tmp/temp.txt"]
+contents = ["wait, this isn't lorem ipsum", "lorem ipsum dolor sit amet", "this should not be allowed"]
+for file, content in zip(files, contents):
     print(f"\nResult for '{file}' directory:")
-    print(f'{get_file_content("/data/bootdev/ai_agent/calculator", file)}')
+    print(f'{write_file("/data/bootdev/ai_agent/calculator", file, content)}')
