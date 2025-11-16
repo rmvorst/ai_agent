@@ -5,12 +5,15 @@ build/
 dist/
 wheels/
 *.egg-info
+pyproject.toml
+
 
 # Virtual environments
 .venv
+.python-version
 
 # Project files
 .env
-calculator/
-!calculator/main.py
-config.py
+test.py
+calculator/tests.py
+
