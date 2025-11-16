@@ -89,8 +89,7 @@ def main():
                             function_call_return = call_function(part.function_call)
                             if function_call_return.parts[0].function_response.response:
                                 messages.append(types.Content(role="user", parts=[types.Part(function_response=function_call_return.parts[0].function_response)]))
-                                #if "--verbose" in sys.argv: # Print function calls (if they exist) if the verbose flag is included in args
-                                if True:
+                                if "--verbose" in sys.argv: # Print function calls (if they exist) if the verbose flag is included in args
                                     print(f"-> {function_call_return.parts[0].function_response.response}")
                             else: # The function call failed
                                 raise Exception("Error: Function call failed.")
