@@ -11,9 +11,12 @@ pyproject.toml
 # Virtual environments
 .venv
 .python-version
+uv.lock
 
 # Project files
 .env
 test.py
 calculator/tests.py
+calculator/main.txt
+calculator/lorem.txt
 
